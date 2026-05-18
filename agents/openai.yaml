@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Writer"
+  short_description: "Draft auditable Codex Goals"
+  default_prompt: "Use $goal-writer to turn this rough task into a strong /goal prompt."
